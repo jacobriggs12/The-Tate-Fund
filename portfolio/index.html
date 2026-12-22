@@ -12,8 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/css/styles.css?v=2">
-<script type="module" src="/js/main.js?v=2"></script>
+<link rel="stylesheet" href="/css/styles.css?v=3">
+<script type="module" src="/js/main.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -42,15 +42,68 @@
 
   <section class="section sand">
     <div class="wrap wrap--wide">
-      <ul class="sectors">
-        <li data-reveal><img src="/images/sector-business.jpg" alt="Meeting room behind glass walls" loading="lazy" decoding="async"><span>Business Services</span></li>
-        <li data-reveal><img src="/images/sector-industrial.jpg" alt="Sparks from metal grinding" loading="lazy" decoding="async"><span>Industrial Services</span></li>
-        <li data-reveal><img src="/images/sector-consumer.jpg" alt="Restaurant interior with warm lighting" loading="lazy" decoding="async"><span>Consumer Services</span></li>
-        <li data-reveal><img src="/images/sector-healthcare.jpg" alt="Medical center building" loading="lazy" decoding="async"><span>Healthcare Services</span></li>
+      <ul class="pf-grid">
+        <li data-reveal>
+          <button class="pf-card" type="button" data-dialog="business" aria-haspopup="dialog">
+            <span class="pf-media"><img src="/images/sector-business.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="pf-row"><span class="pf-name">Business Services</span><span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+          </button>
+        </li>
+        <li data-reveal>
+          <button class="pf-card" type="button" data-dialog="industrial" aria-haspopup="dialog">
+            <span class="pf-media"><img src="/images/sector-industrial.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="pf-row"><span class="pf-name">Industrial Services</span><span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+          </button>
+        </li>
+        <li data-reveal>
+          <button class="pf-card" type="button" data-dialog="consumer" aria-haspopup="dialog">
+            <span class="pf-media"><img src="/images/sector-consumer.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="pf-row"><span class="pf-name">Consumer Services</span><span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+          </button>
+        </li>
+        <li data-reveal>
+          <button class="pf-card" type="button" data-dialog="healthcare" aria-haspopup="dialog">
+            <span class="pf-media"><img src="/images/sector-healthcare.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="pf-row"><span class="pf-name">Healthcare Services</span><span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+          </button>
+        </li>
       </ul>
     </div>
   </section>
 </main>
+
+<dialog class="co-dialog" id="business" aria-labelledby="business-title">
+  <div class="co-dialog-inner">
+    <button class="dialog-close" type="button" aria-label="Close"><span aria-hidden="true">×</span></button>
+    <h2 id="business-title" class="h3">Business Services</h2>
+    <p>Companies that provide essential services to other businesses, often on a recurring or contracted basis. The Tate Fund looks for defensible market positions, predictable cash flow and management teams that hold meaningful equity.</p>
+    <a class="btn" href="/our-strategy/">Our Strategy <span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</dialog>
+<dialog class="co-dialog" id="industrial" aria-labelledby="industrial-title">
+  <div class="co-dialog-inner">
+    <button class="dialog-close" type="button" aria-label="Close"><span aria-hidden="true">×</span></button>
+    <h2 id="industrial-title" class="h3">Industrial Services</h2>
+    <p>Companies that maintain, repair and support the equipment and facilities their customers depend on. The Tate Fund looks for defensible market positions, predictable cash flow and management teams that hold meaningful equity.</p>
+    <a class="btn" href="/our-strategy/">Our Strategy <span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</dialog>
+<dialog class="co-dialog" id="consumer" aria-labelledby="consumer-title">
+  <div class="co-dialog-inner">
+    <button class="dialog-close" type="button" aria-label="Close"><span aria-hidden="true">×</span></button>
+    <h2 id="consumer-title" class="h3">Consumer Services</h2>
+    <p>Companies that serve people directly through local, multi-site or membership-based services. The Tate Fund looks for defensible market positions, predictable cash flow and management teams that hold meaningful equity.</p>
+    <a class="btn" href="/our-strategy/">Our Strategy <span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</dialog>
+<dialog class="co-dialog" id="healthcare" aria-labelledby="healthcare-title">
+  <div class="co-dialog-inner">
+    <button class="dialog-close" type="button" aria-label="Close"><span aria-hidden="true">×</span></button>
+    <h2 id="healthcare-title" class="h3">Healthcare Services</h2>
+    <p>Companies that deliver care to patients or provide the services that healthcare providers rely on. The Tate Fund looks for defensible market positions, predictable cash flow and management teams that hold meaningful equity.</p>
+    <a class="btn" href="/our-strategy/">Our Strategy <span class="arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</dialog>
 
 <footer class="site-footer">
   <div class="wrap wrap--wide">

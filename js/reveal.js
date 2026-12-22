@@ -1,6 +1,6 @@
 import { reducedMotion } from './motion.js';
 
-const CARDS = '.sectors > li, .st-panel, .terms-panel, .principles > div, .explore-item, .st-areas';
+const CARDS = '.sectors > li, .pf-grid > li, .st-panel, .terms-panel, .principles > div, .explore-item, .st-areas';
 const CLIPS = '.spread-media, .media-corner, .ct-media, .st-row-media';
 const TEXT = [
   'main h3', 'main p', 'main .btn', 'main address',
@@ -35,7 +35,7 @@ export function initReveal() {
   const tagged = [];
   const tag = (selector, type) => {
     document.querySelectorAll(selector).forEach((el) => {
-      if (el.closest('header, .hero-media') || tagged.some((t) => t.contains(el))) return;
+      if (el.closest('header, dialog, .hero-media') || tagged.some((t) => t.contains(el))) return;
       el.dataset.m = typeof type === 'function' ? type(el) : type;
       tagged.push(el);
     });
