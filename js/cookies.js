@@ -19,7 +19,10 @@ function render() {
   banner.setAttribute('aria-label', 'Cookie consent');
   banner.innerHTML = `
     <div class="cookie-body">
-      <svg class="cookie-icon" aria-hidden="true"><use href="/images/icons.svg#cookie"></use></svg>
+      <svg class="cookie-icon" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16.5 4A12 12 0 1 0 28 15.5a4.5 4.5 0 0 1-5.6-4.9 4.8 4.8 0 0 1-5.9-6.6z"/>
+        <path stroke-width="3" d="M11.5 12h.01M10.5 19h.01M16.5 16.5h.01M16 23h.01M22 19.5h.01"/>
+      </svg>
       <p class="cookie-text">${MESSAGE}</p>
     </div>
     <div class="cookie-actions">

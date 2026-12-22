@@ -1,10 +1,10 @@
 import { reducedMotion } from './motion.js';
 
-const CARDS = '.sectors > li, .st-panel, .terms-panel, .principles > div, .explore-item, .st-area-panels';
+const CARDS = '.sectors > li, .st-panel, .terms-panel, .principles > div, .explore-item, .st-areas';
 const CLIPS = '.spread-media, .media-corner, .ct-media, .st-row-media';
 const TEXT = [
   'main h3', 'main p', 'main .btn', 'main address',
-  '.values li', '.spread-links li', '.ct-rows li', '.st-tabs',
+  '.values li', '.spread-links li', '.ct-rows li',
   '.footer-row > *', '.copyright', '[data-reveal]',
 ].join(', ');
 

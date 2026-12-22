@@ -12,8 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/css/styles.css">
-<script type="module" src="/js/main.js"></script>
+<link rel="stylesheet" href="/css/styles.css?v=2">
+<script type="module" src="/js/main.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -93,52 +93,60 @@
         <p class="lead">Working with existing management, The Tate Fund concentrates on four areas that drive long-term value:</p>
       </div>
       <div class="st-areas">
-        <div class="st-tabs" role="tablist" aria-label="Areas of value creation" hidden>
-          <button class="st-tab" type="button" role="tab" id="tab-strategy" aria-controls="panel-strategy" aria-selected="true">Strategy</button>
-          <button class="st-tab" type="button" role="tab" id="tab-finance" aria-controls="panel-finance" aria-selected="false" tabindex="-1">Finance</button>
-          <button class="st-tab" type="button" role="tab" id="tab-management" aria-controls="panel-management" aria-selected="false" tabindex="-1">Management</button>
-          <button class="st-tab" type="button" role="tab" id="tab-operations" aria-controls="panel-operations" aria-selected="false" tabindex="-1">Operations</button>
+        <div class="st-area is-open">
+          <h3 class="st-area-title"><button class="st-area-toggle" type="button" id="area-strategy" aria-expanded="true" aria-controls="panel-strategy">Strategy</button></h3>
+          <div class="st-area-panel" id="panel-strategy" role="region" aria-labelledby="area-strategy">
+            <div class="st-area-body">
+              <p class="st-area-text">Active board leadership that sharpens strategic priorities and directs resources to the initiatives with the highest return.</p>
+              <ul class="st-area-list">
+                <li>Market and Customer Segmentation</li>
+                <li>Service Line Extensions</li>
+                <li>Add-on Acquisitions</li>
+                <li>Geographic Expansion</li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="st-area-panels">
-          <div class="st-area" id="panel-strategy" role="tabpanel" aria-labelledby="tab-strategy">
-            <h3 class="st-area-title">Strategy</h3>
-            <p class="st-area-text">Active board leadership that sharpens strategic priorities and directs resources to the initiatives with the highest return.</p>
-            <ul class="st-area-list">
-              <li>Market and Customer Segmentation</li>
-              <li>Service Line Extensions</li>
-              <li>Add-on Acquisitions</li>
-              <li>Geographic Expansion</li>
-            </ul>
+        <div class="st-area">
+          <h3 class="st-area-title"><button class="st-area-toggle" type="button" id="area-finance" aria-expanded="false" aria-controls="panel-finance">Finance</button></h3>
+          <div class="st-area-panel" id="panel-finance" role="region" aria-labelledby="area-finance">
+            <div class="st-area-body">
+              <p class="st-area-text">Financial resources and expertise to build capital structures that keep each company flexible enough to pursue growth as it comes.</p>
+              <ul class="st-area-list">
+                <li>Access to Debt and Equity Markets</li>
+                <li>Tailored Capital Structures</li>
+                <li>Institutional-Grade Financial Reporting</li>
+                <li>Acquisition Financing</li>
+              </ul>
+            </div>
           </div>
-          <div class="st-area" id="panel-finance" role="tabpanel" aria-labelledby="tab-finance">
-            <h3 class="st-area-title">Finance</h3>
-            <p class="st-area-text">Financial resources and expertise to build capital structures that keep each company flexible enough to pursue growth as it comes.</p>
-            <ul class="st-area-list">
-              <li>Access to Debt and Equity Markets</li>
-              <li>Tailored Capital Structures</li>
-              <li>Institutional-Grade Financial Reporting</li>
-              <li>Acquisition Financing</li>
-            </ul>
+        </div>
+        <div class="st-area">
+          <h3 class="st-area-title"><button class="st-area-toggle" type="button" id="area-management" aria-expanded="false" aria-controls="panel-management">Management</button></h3>
+          <div class="st-area-panel" id="panel-management" role="region" aria-labelledby="area-management">
+            <div class="st-area-body">
+              <p class="st-area-text">Leadership support that strengthens the organization as it grows while protecting the culture behind its success.</p>
+              <ul class="st-area-list">
+                <li>Leadership Development</li>
+                <li>Senior Talent Recruitment</li>
+                <li>Equity and Incentive Design</li>
+                <li>Performance Management Systems</li>
+              </ul>
+            </div>
           </div>
-          <div class="st-area" id="panel-management" role="tabpanel" aria-labelledby="tab-management">
-            <h3 class="st-area-title">Management</h3>
-            <p class="st-area-text">Leadership support that strengthens the organization as it grows while protecting the culture behind its success.</p>
-            <ul class="st-area-list">
-              <li>Leadership Development</li>
-              <li>Senior Talent Recruitment</li>
-              <li>Equity and Incentive Design</li>
-              <li>Performance Management Systems</li>
-            </ul>
-          </div>
-          <div class="st-area" id="panel-operations" role="tabpanel" aria-labelledby="tab-operations">
-            <h3 class="st-area-title">Operations</h3>
-            <p class="st-area-text">Hands-on guidance to build infrastructure that scales and processes that hold up through growth.</p>
-            <ul class="st-area-list">
-              <li>Business Planning and Budgeting</li>
-              <li>Operational Best Practices</li>
-              <li>Acquisition Integration</li>
-              <li>Operating Advisor Support</li>
-            </ul>
+        </div>
+        <div class="st-area">
+          <h3 class="st-area-title"><button class="st-area-toggle" type="button" id="area-operations" aria-expanded="false" aria-controls="panel-operations">Operations</button></h3>
+          <div class="st-area-panel" id="panel-operations" role="region" aria-labelledby="area-operations">
+            <div class="st-area-body">
+              <p class="st-area-text">Hands-on guidance to build infrastructure that scales and processes that hold up through growth.</p>
+              <ul class="st-area-list">
+                <li>Business Planning and Budgeting</li>
+                <li>Operational Best Practices</li>
+                <li>Acquisition Integration</li>
+                <li>Operating Advisor Support</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
