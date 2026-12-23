@@ -5,7 +5,7 @@ const CLIPS = '.spread-media, .media-corner, .ct-media, .st-row-media';
 const TEXT = [
   'main h3', 'main p', 'main .btn', 'main address',
   '.values li', '.spread-links li', '.ct-rows li',
-  '.footer-row > *', '.copyright', '[data-reveal]',
+  '.footer-row > *', '[data-reveal]',
 ].join(', ');
 
 const STEP = { words: 260, card: 140 };
@@ -35,7 +35,7 @@ export function initReveal() {
   const tagged = [];
   const tag = (selector, type) => {
     document.querySelectorAll(selector).forEach((el) => {
-      if (el.closest('header, dialog, .hero-media') || tagged.some((t) => t.contains(el))) return;
+      if (el.closest('header, dialog, .hero-media') || tagged.some((t) => t.contains(el) || el.contains(t))) return;
       el.dataset.m = typeof type === 'function' ? type(el) : type;
       tagged.push(el);
     });
